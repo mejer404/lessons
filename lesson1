@@ -1,0 +1,7 @@
+def CALCULATOR():
+    num = int(input("ВВЕДИ целочисленное значение: "))
+    num1 = int(input("ВВЕДИ целочисленное значение: "))
+    s = num + num1
+    print(s)
+
+CALCULATOR()
